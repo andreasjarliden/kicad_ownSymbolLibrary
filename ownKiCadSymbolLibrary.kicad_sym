@@ -18,10 +18,10 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
+		(property "Value" "EPM3032A"
+			(at 0.254 21.59 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29,7 +29,7 @@
 			)
 		)
 		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"
-			(at 0 0 0)
+			(at 25.654 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
